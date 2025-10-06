@@ -12,7 +12,7 @@
     "preview": "vite preview"
   },
   "devDependencies": {
-    "vite": "^5.1.0"
+    "vite": "^7.1.9"
   },
   "dependencies": {
     "unplugin-favicons": "file:.."
