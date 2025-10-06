@@ -1,0 +1,20 @@
+{
+  "name": "favicon-plugin-example",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:staging": "vite build --mode staging",
+    "build:development": "vite build --mode development",
+    "build:testing": "vite build --mode testing",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.1.0"
+  },
+  "dependencies": {
+    "unplugin-favicons": "file:.."
+  }
+}
