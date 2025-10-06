@@ -5,9 +5,9 @@
 [![npm version](https://img.shields.io/npm/v/favigo.svg?style=flat&colorA=18181B&colorB=28CF8D)](https://www.npmjs.com/package/favigo)
 [![npm downloads](https://img.shields.io/npm/dm/favigo.svg?style=flat&colorA=18181B&colorB=28CF8D)](https://www.npmjs.com/package/favigo)
 [![bundle size](https://img.shields.io/bundlephobia/minzip/favigo?style=flat&colorA=18181B&colorB=28CF8D)](https://bundlephobia.com/package/favigo)
-[![license](https://img.shields.io/npm/l/favigo.svg?style=flat&colorA=18181B&colorB=28CF8D)](https://github.com/rivet-gg/favigo/blob/main/LICENSE)
+[![license](https://img.shields.io/npm/l/favigo.svg?style=flat&colorA=18181B&colorB=28CF8D)](https://github.com/jog1t/favigo/blob/main/LICENSE)
 
-[![pkg.pr.new](https://img.shields.io/badge/pkg.pr.new-review-F06292?style=flat&colorA=18181B)](https://pkg.pr.new/rivet-gg/favigo)
+[![pkg.pr.new](https://img.shields.io/badge/pkg.pr.new-review-F06292?style=flat&colorA=18181B)](https://pkg.pr.new/jog1t/favigo)
 
 **Universal favicon generator for Vite, Webpack, Rollup, esbuild, and more.**
 
@@ -314,7 +314,7 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 Try preview packages from PRs:
 ```bash
-npm install https://pkg.pr.new/rivet-gg/favigo@{pr-number}
+npm install https://pkg.pr.new/jog1t/favigo@{pr-number}
 ```
 
 ---
@@ -327,9 +327,9 @@ MIT
 
 ## 🔗 Links
 
-- [GitHub Repository](https://github.com/rivet-gg/favigo)
+- [GitHub Repository](https://github.com/jog1t/favigo)
 - [npm Package](https://www.npmjs.com/package/favigo)
-- [Report Issues](https://github.com/rivet-gg/favigo/issues)
+- [Report Issues](https://github.com/jog1t/favigo/issues)
 
 ---
 
