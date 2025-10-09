@@ -95,7 +95,7 @@
     "@types/node": "^20.11.30",
     "lefthook": "^1.13.6",
     "typescript": "^5.4.3",
-    "unbuild": "^2.0.0"
+    "unbuild": "^3.6.1"
   },
   "peerDependencies": {
     "esbuild": "*",
